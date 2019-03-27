@@ -1,1 +1,4 @@
-TODO
+- Help translate: https://translations.launchpad.net/osd-lyrics
+- Patch: https://github.com/osdlyrics/osdlyrics/pulls
+- Bug report: https://github.com/osdlyrics/osdlyrics/issues
+- Any visual design is welcome :)
